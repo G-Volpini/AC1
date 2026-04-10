@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AC1</string>
+    <string name="cadastrar_novo_usuario">Cadastrar novo usuario</string>
+    <string name="nome">Nome</string>
+    <string name="cadastrar_usuario">Cadastrar Usuario</string>
+    <string name="favoritar_contato">Favoritar contato</string>
+    <string name="cidade">Cidade</string>
+    <string name="gerenciador_de_contatos_pessoais">Gerenciador de Contatos Pessoais</string>
+    <string name="telefone">Telefone</string>
+    <string name="e_mail">E-Mail</string>
+    <string name="cancelar_cadastro">Cancelar Cadastro</string>
+    <string name="voltar">Voltar</string>
+</resources>

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CadastroActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/gerenciador_de_contatos_pessoais"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.022" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="52dp"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        >
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cadastrar_novo_usuario"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.11"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.129" />
+
+    <EditText
+        android:id="@+id/editTextNome"
+        android:layout_width="237dp"
+        android:layout_height="45dp"
+        android:hint="@string/nome"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:maxLines="1"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="115dp" />
+
+    <EditText
+        android:id="@+id/editTextPhone"
+        android:layout_width="237dp"
+        android:layout_height="45dp"
+        android:hint="@string/telefone"
+        android:inputType="number|phone"
+        android:autofillHints=""
+        android:maxLines="1"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="160dp" />
+
+    <EditText
+        android:id="@+id/editTextEmail"
+        android:layout_width="237dp"
+        android:layout_height="45dp"
+        android:hint="@string/e_mail"
+        android:autofillHints=""
+        android:inputType="text|textEmailAddress"
+        android:maxLines="1"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="205dp" />
+
+    <Spinner
+        android:layout_width="317dp"
+        android:layout_height="49dp"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="268dp" />
+
+    <EditText
+        android:id="@+id/editTextCity"
+        android:layout_width="237dp"
+        android:layout_height="45dp"
+        android:autofillHints=""
+        android:hint="@string/cidade"
+        android:inputType="text"
+        android:maxLines="1"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="343dp" />
+
+    <CheckBox
+        android:id="@+id/checkbox"
+        android:layout_width="328dp"
+        android:layout_height="45dp"
+        android:text="@string/favoritar_contato"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="395dp" />
+
+    <Button
+        android:id="@+id/confirm_button"
+        android:layout_width="338dp"
+        android:layout_height="48dp"
+        android:text="@string/cadastrar_usuario"
+        tools:layout_editor_absoluteX="36dp"
+        tools:layout_editor_absoluteY="590dp" />
+
+    <Button
+        android:id="@+id/cancel_button"
+        android:layout_width="338dp"
+        android:layout_height="48dp"
+        android:onClick="Voltar"
+        android:text="@string/cancelar_cadastro"
+        tools:layout_editor_absoluteX="36dp"
+        tools:layout_editor_absoluteY="590dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

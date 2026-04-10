@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CadastroActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lista de Contatos"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.022" />
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="52dp"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        >
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            >
+
+            <TextView
+                android:layout_width="228dp"
+                android:layout_height="22dp"
+                android:text="Nome" />
+
+            <TextView
+                android:layout_width="134dp"
+                android:layout_height="22dp"
+                android:text="Idade" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="José" />
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="22" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Telefone" />
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Cidade" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="12123123" />
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Sorocaba" />
+        </TableRow>
+
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Favorito" />
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Familiar" />
+        </TableRow>
+
+
+        <TableRow
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Sim" />
+
+            <TextView
+                android:layout_height="22dp"
+                android:text="Avô" />
+        </TableRow>
+
+        <Button
+            android:id="@+id/cancel_buttonlist"
+            android:layout_width="338dp"
+            android:layout_height="48dp"
+            android:onClick="Voltar"
+            android:text="@string/voltar"
+            tools:layout_editor_absoluteX="36dp"
+            tools:layout_editor_absoluteY="590dp" />
+
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
